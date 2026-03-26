@@ -1,0 +1,305 @@
+{
+  "6e122336": {
+    "status": "processing",
+    "progress": "🎙️ Transcrevendo com Whisper large-v3...",
+    "video_info": {
+      "title": "Mom Realizes Her Daughter Just Decapitated Someone",
+      "duration": 2881,
+      "channel": "Dr Insanity",
+      "upload_date": "20251115",
+      "view_count": 8399576,
+      "thumbnail": "https://i.ytimg.com/vi_webp/Hd3LWuNUtQg/maxresdefault.webp"
+    },
+    "files": {},
+    "error": ""
+  },
+  "907ce4af": {
+    "status": "error",
+    "progress": "❌ Erro: Unable to download video: [Errno 22] Invalid argument",
+    "video_info": {},
+    "files": {},
+    "error": "Unable to download video: [Errno 22] Invalid argument",
+    "logs": [
+      "🚀 Iniciando novo job...",
+      "Iniciando download...",
+      "Extraindo informações de https://www.youtube.com/watch?v=9tXhde2ilgI..."
+    ]
+  },
+  "c12ba9d7": {
+    "status": "processing",
+    "progress": "📥 Baixando áudio...",
+    "video_info": {},
+    "files": {},
+    "error": "",
+    "logs": [
+      "🚀 Iniciando novo job...",
+      "Iniciando download...",
+      "Extraindo informações de https://www.youtube.com/watch?v=9tXhde2ilgI..."
+    ]
+  },
+  "cbf1c624": {
+    "status": "processing",
+    "progress": "Transcrevendo com Whisper large-v3...",
+    "video_info": {
+      "title": "Burrice e a sensação de potencial desperdiçado | Live diária #542",
+      "duration": 2293,
+      "channel": "Italo Marsili",
+      "upload_date": "20260115",
+      "view_count": 428,
+      "thumbnail": "https://i.ytimg.com/vi/gedT9iKxl3o/maxresdefault.jpg"
+    },
+    "files": {},
+    "error": "",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "Extraindo informações de https://www.youtube.com/watch?v=gedT9iKxl3o...",
+      "[yt-dlp] Download completo",
+      "Download finalizado: Burrice e a sensação de potencial desperdiçado | Live diária #542",
+      "Carregando modelo e iniciando transcrição (isso pode levar um tempo)...",
+      "Convertendo áudio para WAV...",
+      "Conversão concluída"
+    ]
+  },
+  "ee747ecb": {
+    "status": "processing",
+    "progress": "Transcrevendo com Whisper large-v3...",
+    "video_info": {
+      "title": "Burrice e a sensação de potencial desperdiçado | Live diária #542",
+      "duration": 2293,
+      "channel": "Italo Marsili",
+      "upload_date": "20260115",
+      "view_count": 428,
+      "thumbnail": "https://i.ytimg.com/vi/gedT9iKxl3o/maxresdefault.jpg"
+    },
+    "files": {},
+    "error": "",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "Extraindo informações de https://www.youtube.com/watch?v=gedT9iKxl3o...",
+      "[yt-dlp] Download completo",
+      "Download finalizado: Burrice e a sensação de potencial desperdiçado | Live diária #542",
+      "Carregando modelo e iniciando transcrição (isso pode levar um tempo)...",
+      "Convertendo áudio para WAV...",
+      "Conversão concluída"
+    ]
+  },
+  "21f9f1d4": {
+    "status": "processing",
+    "progress": "Transcrevendo com Whisper large-v3...",
+    "video_info": {
+      "title": "ABANDONE OS JOGOS COMPETITIVOS",
+      "duration": 597,
+      "channel": "Nero ez",
+      "upload_date": "20260115",
+      "view_count": 86,
+      "thumbnail": "https://i.ytimg.com/vi/AgXGZIx8DnM/maxresdefault.jpg"
+    },
+    "files": {},
+    "error": "",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "Extraindo informações de https://www.youtube.com/watch?v=AgXGZIx8DnM&pp=0gcJCU8KAYcqIYzv...",
+      "[yt-dlp] Download completo",
+      "Download finalizado: ABANDONE OS JOGOS COMPETITIVOS",
+      "Carregando modelo e iniciando transcrição (isso pode levar um tempo)...",
+      "Convertendo áudio para WAV...",
+      "Conversão concluída"
+    ]
+  },
+  "3d5172e4": {
+    "status": "completed",
+    "progress": "Transcrição concluída!",
+    "video_info": {
+      "title": "Teoria do alinhamento #sergiosacani #astronomia #universo #ciênciasemfim #curiosidades",
+      "duration": 64,
+      "channel": "Astronomic cuts",
+      "upload_date": "20260113",
+      "view_count": 188128,
+      "thumbnail": "https://i.ytimg.com/vi/dwNei6K7gqI/maxresdefault.jpg"
+    },
+    "files": {
+      "txt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\3d5172e4\\transcript.txt",
+      "json": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\3d5172e4\\transcript.json",
+      "srt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\3d5172e4\\transcript.srt",
+      "vtt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\3d5172e4\\transcript.vtt",
+      "md": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\3d5172e4\\transcript.md"
+    },
+    "error": "",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "[yt-dlp] Extraindo informações de https://www.youtube.com/shorts/dwNei6K7gqI...",
+      "[yt-dlp] Vídeo: Teoria do alinhamento #sergiosacani #astronomia #universo #ciênciasemfim #curiosidades",
+      "[yt-dlp] Duração: 1min 4s",
+      "[yt-dlp] Iniciando download do áudio...",
+      "[yt-dlp] Baixando: 1.6% @ 7.47 MB/s",
+      "[yt-dlp] Baixando: 3.2% @ 2.01 MB/s",
+      "[yt-dlp] Baixando: 6.6% @ 1.75 MB/s",
+      "[yt-dlp] Baixando: 13.3% @ 2.52 MB/s",
+      "[yt-dlp] Baixando: 26.7% @ 3.78 MB/s",
+      "[yt-dlp] Baixando: 53.5% @ 6.01 MB/s",
+      "[yt-dlp] Baixando: 100.0% @ 9.13 MB/s",
+      "[yt-dlp] Download completo",
+      "[yt-dlp] Download concluído: Teoria do alinhamento #sergiosacani #astronomia #universo #ciênciasemfim #curiosidades",
+      "Download finalizado: Teoria do alinhamento #sergiosacani #astronomia #universo #ciênciasemfim #curiosidades",
+      "Carregando modelo e iniciando transcrição (isso pode levar um tempo)...",
+      "Convertendo áudio para WAV...",
+      "[ffmpeg] Iniciando conversão de áudio...",
+      "[ffmpeg] Processando: 00:01:03.81",
+      "[ffmpeg] Conversão concluída com sucesso",
+      "[whisper] Iniciando transcrição com Whisper large-v3...",
+      "[whisper] Isso pode levar alguns minutos dependendo do tamanho do áudio...",
+      "[whisper] Processando áudio (isso pode demorar)...",
+      "[whisper] Transcrição concluída!",
+      "[whisper] Processados 32 segmentos (~239 palavras)",
+      "[whisper] Duração transcrita: 01:03",
+      "Transcrição finalizada.",
+      "Salvando arquivos de saída...",
+      "Job concluído com sucesso!"
+    ]
+  },
+  "dab3de96": {
+    "status": "completed",
+    "progress": "Transcrição concluída!",
+    "video_info": {
+      "title": "🏡❤️ PAI SOLO - BIFE A MILANESA PRAS CRIANÇAS de FÉRIAS #vlog #comedia #vlogcomigo #humor",
+      "duration": 67,
+      "channel": "vlog do pai solteiro",
+      "upload_date": "20260106",
+      "view_count": 689722,
+      "thumbnail": "https://i.ytimg.com/vi/JI5HLtiDxuQ/maxresdefault.jpg"
+    },
+    "files": {
+      "txt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\dab3de96\\transcript.txt",
+      "json": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\dab3de96\\transcript.json",
+      "srt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\dab3de96\\transcript.srt",
+      "vtt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\dab3de96\\transcript.vtt",
+      "md": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\dab3de96\\transcript.md"
+    },
+    "error": "",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "[yt-dlp] Extraindo informações de https://www.youtube.com/shorts/JI5HLtiDxuQ...",
+      "[yt-dlp] Vídeo: 🏡❤️ PAI SOLO - BIFE A MILANESA PRAS CRIANÇAS de FÉRIAS #vlog #comedia #vlogcomigo #humor",
+      "[yt-dlp] Duração: 1min 7s",
+      "[yt-dlp] Iniciando download do áudio...",
+      "[yt-dlp] Baixando: 0.1% @ 0.29 MB/s",
+      "[yt-dlp] Baixando: 0.3% @ 0.72 MB/s",
+      "[yt-dlp] Baixando: 0.8% @ 1.29 MB/s",
+      "[yt-dlp] Baixando: 1.7% @ 2.33 MB/s",
+      "[yt-dlp] Baixando: 3.4% @ 1.88 MB/s",
+      "[yt-dlp] Baixando: 6.9% @ 2.33 MB/s",
+      "[yt-dlp] Baixando: 14.0% @ 3.13 MB/s",
+      "[yt-dlp] Baixando: 28.1% @ 4.59 MB/s",
+      "[yt-dlp] Baixando: 56.4% @ 7.26 MB/s",
+      "[yt-dlp] Baixando: 100.0% @ 2.48 MB/s",
+      "[yt-dlp] Download completo",
+      "[yt-dlp] Download concluído: 🏡❤️ PAI SOLO - BIFE A MILANESA PRAS CRIANÇAS de FÉRIAS #vlog #comedia #vlogcomigo #humor",
+      "Download finalizado: 🏡❤️ PAI SOLO - BIFE A MILANESA PRAS CRIANÇAS de FÉRIAS #vlog #comedia #vlogcomigo #humor",
+      "Carregando modelo e iniciando transcrição (isso pode levar um tempo)...",
+      "Convertendo áudio para WAV...",
+      "[ffmpeg] Iniciando conversão de áudio...",
+      "[ffmpeg] Processando: 00:01:06.69",
+      "[ffmpeg] Conversão concluída com sucesso",
+      "[whisper] Iniciando transcrição com Whisper large-v3...",
+      "[whisper] Isso pode levar alguns minutos dependendo do tamanho do áudio...",
+      "[whisper] Processando áudio (isso pode demorar)...",
+      "[whisper] Transcrição concluída!",
+      "[whisper] Processados 23 segmentos (~354 palavras)",
+      "[whisper] Duração transcrita: 01:06",
+      "Transcrição finalizada.",
+      "Salvando arquivos de saída...",
+      "Job concluído com sucesso!"
+    ]
+  },
+  "d38dd405": {
+    "status": "error",
+    "progress": "Erro: utf_8_encode() argument 1 must be str, not bytes",
+    "video_info": {},
+    "files": {},
+    "error": "utf_8_encode() argument 1 must be str, not bytes",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "[yt-dlp] Extraindo informações de https://www.youtube.com/shorts/OYPE-ydnOhI...",
+      "[yt-dlp] Erro no download: utf_8_encode() argument 1 must be str, not bytes",
+      "Erro fatal: utf_8_encode() argument 1 must be str, not bytes"
+    ],
+    "created_at": "2026-01-16T01:21:36.068657"
+  },
+  "06246832": {
+    "status": "error",
+    "progress": "Erro: utf_8_encode() argument 1 must be str, not bytes",
+    "video_info": {},
+    "files": {},
+    "error": "utf_8_encode() argument 1 must be str, not bytes",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "[yt-dlp] Extraindo informações de https://www.youtube.com/shorts/OYPE-ydnOhI...",
+      "[yt-dlp] Erro no download: utf_8_encode() argument 1 must be str, not bytes",
+      "Erro fatal: utf_8_encode() argument 1 must be str, not bytes"
+    ],
+    "created_at": "2026-01-16T01:24:19.505300"
+  },
+  "c6225698": {
+    "status": "completed",
+    "progress": "Transcrição concluída!",
+    "video_info": {
+      "title": "PEIXE EMPANADO c/ CATUPIRY | Petisco de bar c/ CERVEJA",
+      "duration": 135,
+      "channel": "GG BRASA",
+      "upload_date": "20260114",
+      "view_count": 130334,
+      "thumbnail": "https://i.ytimg.com/vi/SgmjkMhN25w/maxresdefault.jpg"
+    },
+    "files": {
+      "txt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\c6225698\\transcript.txt",
+      "json": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\c6225698\\transcript.json",
+      "srt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\c6225698\\transcript.srt",
+      "vtt": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\c6225698\\transcript.vtt",
+      "md": "C:\\Users\\unloc\\OneDrive\\Documents\\yt-transcriber\\output\\c6225698\\transcript.md"
+    },
+    "error": "",
+    "logs": [
+      "Iniciando novo job...",
+      "Iniciando download...",
+      "[yt-dlp] Extraindo informações de https://www.youtube.com/shorts/SgmjkMhN25w...",
+      "[yt-dlp] Vídeo: PEIXE EMPANADO c/ CATUPIRY | Petisco de bar c/ CERVEJA",
+      "[yt-dlp] Duração: 2min 15s",
+      "[yt-dlp] Iniciando download do áudio...",
+      "[yt-dlp] Baixando: 0.2% @ 1.46 MB/s",
+      "[yt-dlp] Baixando: 0.4% @ 2.16 MB/s",
+      "[yt-dlp] Baixando: 0.9% @ 4.62 MB/s",
+      "[yt-dlp] Baixando: 1.8% @ 1.86 MB/s",
+      "[yt-dlp] Baixando: 3.7% @ 2.30 MB/s",
+      "[yt-dlp] Baixando: 7.4% @ 3.16 MB/s",
+      "[yt-dlp] Baixando: 14.8% @ 4.74 MB/s",
+      "[yt-dlp] Baixando: 29.7% @ 7.62 MB/s",
+      "[yt-dlp] Baixando: 59.4% @ 12.65 MB/s",
+      "[yt-dlp] Baixando: 100.0% @ 18.64 MB/s",
+      "[yt-dlp] Download completo",
+      "[yt-dlp] Download concluído: PEIXE EMPANADO c/ CATUPIRY | Petisco de bar c/ CERVEJA",
+      "Download finalizado: PEIXE EMPANADO c/ CATUPIRY | Petisco de bar c/ CERVEJA",
+      "Carregando modelo e iniciando transcrição (isso pode levar um tempo)...",
+      "Convertendo áudio para WAV...",
+      "[ffmpeg] Iniciando conversão de áudio...",
+      "[ffmpeg] Processando: 00:02:15.28",
+      "[ffmpeg] Conversão concluída com sucesso",
+      "[whisper] Iniciando transcrição com Whisper large-v3...",
+      "[whisper] Isso pode levar alguns minutos dependendo do tamanho do áudio...",
+      "[whisper] Processando áudio (isso pode demorar)...",
+      "[whisper] Transcrição concluída!",
+      "[whisper] Processados 84 segmentos (~327 palavras)",
+      "[whisper] Duração transcrita: 02:15",
+      "Transcrição finalizada.",
+      "Salvando arquivos de saída...",
+      "Job concluído com sucesso!"
+    ],
+    "created_at": "2026-01-16T01:27:16.435892"
+  }
+}
